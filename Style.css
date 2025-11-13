@@ -1,0 +1,21 @@
+/*global css*/
+*{
+    font-size: 30px;
+    font-weight: 500;
+}
+/*knuckles*/
+h3{
+    color: red;
+}
+/*amy rose*/
+h4{
+    color: pink;
+}
+/*silver*/
+.myclass{
+    color:azure;
+}
+/*chip*/
+h5,p{
+    color:maroon
+}
